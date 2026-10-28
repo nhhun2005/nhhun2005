@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**nhhun2005/nhhun2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Huan!
 
-Here are some ideas to get you started:
+Software Engineering Student | Aspiring Java Backend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Fourth-year Software Engineering student
+- Focusing on Java, Spring Boot and RESTful APIs
+
+## Tech Stack
+
+**Backend:** Java, Spring Boot, Spring Security (Learning), JPA
+
+**Database:** PostgreSQL, Redis (Learning)
+
+**Frontend:** Angular (Learning)
+
+**Tools:** Git, Docker, Linux (WSL), GitHub Actions
