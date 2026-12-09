@@ -13,6 +13,6 @@ Software Engineering Student | Aspiring Java Backend Developer
 
 **Database:** PostgreSQL, Redis (Learning)
 
-**Frontend:** Angular (Learning)
+**Frontend:** React (Learning)
 
 **Tools:** Git, Docker, Linux (WSL), GitHub Actions
