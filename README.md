@@ -15,4 +15,4 @@ Software Engineering Student | Aspiring Java Backend Developer
 
 **Frontend:** Angular (Learning)
 
-**Tools:** Git, Docker, Linux (WSL), GitHub Actions
+**Tools:** Git, Docker, Linux (Native), GitHub Actions
